@@ -1,0 +1,19 @@
+{
+  "name": "enbridge-lakeflow-connect",
+  "description": "Enbridge-focused, executable skill to set up Databricks Lakeflow Connect ingestion for Oracle (database CDC) and SharePoint/M365 connectors. Runnable inside Genie Code / Databricks Assistant Agent Mode and Copilot-style AI tools.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Enbridge x Databricks Field Engineering"
+  },
+  "keywords": [
+    "enbridge",
+    "lakeflow-connect",
+    "ingestion",
+    "oracle",
+    "cdc",
+    "sharepoint",
+    "m365",
+    "databricks"
+  ],
+  "skills": "./skills/"
+}
